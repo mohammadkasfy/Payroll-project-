@@ -1,1 +1,12 @@
+What I did: I built a command-line Payroll System using Python and a PostgreSQL database. I wrote the code that connects to the database, manages employee records, and calculates salaries.
 
+What it does:
+
+Connects to PostgreSQL and creates the database tables automatically if they don't exist yet.
+Lets me add, view, update and delete employees.
+Stores each employee's details (name, department, start and end dates) and salary parts (basic, housing, transportation, food).
+Records daily attendance, including overtime hours and absences.
+Calculates net salary by adding overtime pay to gross pay and subtracting deductions for absent days.
+Lets me search the employee list by department and limit how many rows are shown.
+
+What it's for: It's a simple tool for a company or small business to keep employee records in one place and work out monthly pay without doing the calculations by hand. It also shows how to build a database-driven application with Python, including SQL queries, user input and data validation.
